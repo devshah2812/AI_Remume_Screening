@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Screener</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <div class="badge">OpenAi POWERED</div>
+            <h1>AI Resume Screening System</h1>
+            <p>Paste a job description and candidate resumes — AI ranks and scores each match</p>
+        </div>
+
+
+
+        <!-- Job Description -->
+        <div class="card">
+            <div class="card-title"><span class="dot dot-blue"></span>Job description</div>
+            <textarea id="jd" rows="6"
+                placeholder="Paste the job description here — include required skills, experience, responsibilities, and qualifications..."></textarea>
+        </div>
+
+        <!-- Resumes -->
+        <div class="card">
+            <div class="card-title"><span class="dot dot-purple"></span>Candidate resumes</div>
+            <div id="resumeStack"></div>
+            <button class="btn-add" onclick="addResume()">+ add resume</button>
+        </div>
+
+        <button class="btn-run" id="runBtn" onclick="run()">Screen &amp; Rank Candidates</button>
+
+        <div id="resultsArea" style="margin-top:20px">
+            <div class="empty">
+                <div class="empty-icon">◎</div>
+                Results will appear here after screening
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
+
+
+<!-- //sample 
+Job Title: NLP Engineer
+
+We are looking for an NLP Engineer with experience in building machine learning models for text processing.
+
+Requirements:
+- Strong proficiency in Python
+- Experience with NLP libraries (spaCy, NLTK, HuggingFace)
+- Knowledge of machine learning and deep learning
+- Experience with SQL and data handling
+- Familiarity with cloud platforms (AWS or GCP) is a plus
+
+Responsibilities:
+- Build and deploy NLP models
+- Process and analyze large text datasets
+- Collaborate with data scientists and engineers
+
+cadidate 1;
+Name: Alice Johnson
+
+Skills:
+Python, NLP, spaCy, NLTK, Machine Learning, Deep Learning, SQL
+
+Experience:
+- 3 years as a Data Scientist working on text classification and sentiment analysis
+- Built NLP pipelines using spaCy and HuggingFace transformers
+
+Education:
+B.Sc. in Computer Science
+
+Candidate 2:
+Name: Bob Smith
+
+Skills:
+Java, Spring Boot, REST APIs, MySQL
+
+Experience:
+- 4 years as a Backend Developer building web applications
+- Worked with databases and API integrations
+
+Education:
+B.Tech in Information Technology
+
+Candidate 3:
+Name: Carol Lee
+
+Skills:
+Python, Pandas, Data Analysis, Machine Learning, TensorFlow
+
+Experience:
+- 2 years as a Data Analyst
+- Worked on predictive modeling and data visualization
+
+Education:
+M.Sc. in Data Science// -->
+
